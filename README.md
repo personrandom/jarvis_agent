@@ -8,6 +8,7 @@ No cloud API, no API keys, and no data leaves your computer. Once the model is d
 
 - agent.py: The python code for the JARVIS AI Agent. Works as a chatbot with access to the tools get_time, list_tools, list_files, read_file, write_file, run_python.
 - Modelfile: Contains JARVIS' personality. Used once.
+- requirements.txt: Contains requirement(s) to download with pip install.
 - jarvis_files: The agent's sandbox. JARVIS only has access to files in this directory.
 
 ## What it does
