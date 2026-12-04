@@ -69,7 +69,7 @@ The model never touches your files or runs code itself. It only requests actions
 
 ```bash
 
-# 0. Install [Ollama](https://ollama.com)
+# 0. Install Ollama at https://ollama.com
 
 # 1. Clone the repo
 git clone https://github.com/personrandom/jarvis_agent.git
