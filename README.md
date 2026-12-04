@@ -80,7 +80,7 @@ python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
 
-# 3. Download a model (only step that needs internet). qwen3.5:2b is the AI model I used.
+# 3. Download an AI model. I used qwen3.5:2b.
 ollama pull qwen3.5:2b
 
 # 4. Build the Jarvis persona from the Modelfile
