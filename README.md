@@ -1,4 +1,4 @@
-# Jarvis: a local AI agent with sandboxed tools
+# JARVIS: a local AI agent with sandboxed tools
 
 A small command-line AI agent that runs entirely on your own machine, inspired by Tony Stark's J.A.R.V.I.S. It uses a locally hosted language model (through [Ollama](https://ollama.com)) and a handful of Python tools that let the model read files, write files, and run scripts, with guardrails around each action.
 
@@ -104,14 +104,3 @@ Start the agent and type requests at the `YOU:` prompt. Type `exit` or `quit` to
 - **Context window.** Ollama's default context is 4096 tokens, shared by the persona, tool descriptions, conversation history, and tool results. In longer sessions the model can lose information from the start of the prompt.
 - **Code execution is not fully isolated.** `run_python` restricts which file is launched and how long it runs, but a running script has the same permissions as your user account. The confirmation prompt, where you read the code first, is the real safeguard. Only approve code you have read.
 - **Scripts cannot prompt for input.** Scripts run without keyboard input, so the agent should write scripts that take no input or use command-line arguments.
-
-
-## Project structure
-
-```
-.
-├── agent.py            # tools and the agent loop
-├── Modelfile           # persona and model settings for Ollama
-├── requirements.txt
-└── README.md
-```
